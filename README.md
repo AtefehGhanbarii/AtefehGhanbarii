@@ -52,8 +52,7 @@ A full-stack e-commerce application designed for an online electronics and gadge
 - Currently improving my backend development skills.
 
  📫 Contact
-
-- GitHub: [@AtefehGhanbarii](https://github.com/AtefehGhanbarii)
-- I'm open to discussing frontend development opportunities and professional collaborations.
-
-Email: atf.ghanbari@gmail.com
+ 
+ I'm open to discussing frontend development opportunities and professional collaborations.
+  - GitHub: [@AtefehGhanbarii](https://github.com/AtefehGhanbarii)
+  - Email: atf.ghanbari@gmail.com
